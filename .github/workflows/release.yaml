@@ -25,6 +25,9 @@ jobs:
     outputs:
       releases_created: ${{ steps.release.outputs.releases_created }}
       paths_released: ${{ steps.release.outputs.paths_released }}
+      # Tag of the telicent-core release made in this run (e.g. "telicent-core-v1.4.0").
+      # Empty if telicent-core was not released. Used to tell the docs repo to publish.
+      core_tag: ${{ steps.release.outputs['charts/telicent-core--tag_name'] }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -138,3 +141,33 @@ jobs:
             echo "signing $ref"
             cosign sign --yes "$ref"
           done < "$refs_file"
+
+  # Tell docs.telicent.io that a telicent-core release has published (the
+  # release-please--branches--main--components--telicent-core PR was merged), so
+  # it publishes the staged docs on its `next` branch.
+  #  - Releases of other charts do nothing: core_tag is empty, so the job is skipped.
+  notify-docs:
+    if: needs.create-release-pr-or-tag-release.outputs.core_tag != '' && github.ref_name == 'main'
+    name: Trigger docs publish
+    needs: [create-release-pr-or-tag-release, publish]
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Get token for docs repo
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.DOCS_RELEASE_APP_ID }}
+          private-key: ${{ secrets.DOCS_RELEASE_APP_PRIVATE_KEY }}
+          owner: Telicent-io
+          repositories: docs.telicent.io
+      - name: Send repository_dispatch to docs.telicent.io
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          CORE_TAG: ${{ needs.create-release-pr-or-tag-release.outputs.core_tag }}
+        run: |
+          echo "Released telicent-core: $CORE_TAG"
+          gh api --method POST repos/Telicent-io/docs.telicent.io/dispatches \
+            -f event_type=core-charts-released \
+            -f "client_payload[tags][]=$CORE_TAG" \
+            -f "client_payload[source_run]=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
