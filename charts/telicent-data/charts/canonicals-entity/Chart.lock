@@ -7,6 +7,6 @@ dependencies:
   version: 0.0.6
 - name: canonicals-address-resolver-mapper
   repository: oci://quay.io/telicent/charts
-  version: 1.0.2
-digest: sha256:ac0f742930ed82200c466c3bda5b22000f3373ac3ecb8058fdc5afa032a42211
-generated: "2026-11-25T10:10:57.302061835Z"
+  version: 1.0.3
+digest: sha256:153863c1f53ff413b396ab24ca2d9ca809b67e66ab1f3ee8f22e7184c18e95a0
+generated: "2026-12-04T16:02:22.750372276Z"
