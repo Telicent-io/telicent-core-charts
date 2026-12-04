@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.2](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-data-v1.1.1...telicent-data-v1.1.2) (2026-12-04)
+
+
+### Dependencies
+
+* bump canonicals-address-resolver-mapper from 1.0.2 to 1.0.3 ([aca4957](https://github.com/Telicent-io/telicent-core-charts/commit/aca4957952dcfb21ceeea2c3ef21777e81fa50dd))
+* bump canonicals-vehicle-resolver-mapper from 1.0.1 to 1.0.2 ([c7f2a64](https://github.com/Telicent-io/telicent-core-charts/commit/c7f2a6453b6f368bbbb39aec7609811479d53dee))
+
 ## [1.1.1](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-data-v1.1.0...telicent-data-v1.1.1) (2026-11-25)
 
 
