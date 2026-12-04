@@ -1,12 +1,12 @@
 dependencies:
 - name: canonicals-vehicle-resolver-mapper
   repository: oci://quay.io/telicent/charts
-  version: 1.0.1
+  version: 1.0.2
 - name: canonicals-entity-knowledge-mapper
   repository: oci://quay.io/telicent/charts
   version: 0.0.6
 - name: canonicals-address-resolver-mapper
   repository: oci://quay.io/telicent/charts
   version: 1.0.3
-digest: sha256:153863c1f53ff413b396ab24ca2d9ca809b67e66ab1f3ee8f22e7184c18e95a0
-generated: "2026-12-04T16:02:22.750372276Z"
+digest: sha256:27e9a38bdd89bf488a8482fb17d7386651d1ffdadcbca74a81e95a2ed7b11bce
+generated: "2026-12-04T16:08:04.880015704Z"
