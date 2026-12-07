@@ -50,10 +50,10 @@ and `canonicals-ontology` umbrella charts.
 
 ## Uninstalling the Chart
 
-To uninstall/delete the `telicent-data` deployment:
+To uninstall the `telicent-data` deployment:
 
 ```console
-helm delete telicent-data
+helm uninstall telicent-data
 ```
 
 The command removes all Kubernetes Jobs, Secrets, and ServiceAccounts associated with the chart.
