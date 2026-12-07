@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.3](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-data-v1.1.2...telicent-data-v1.1.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* documentation error ([9006ca1](https://github.com/Telicent-io/telicent-core-charts/commit/9006ca116794a1636d6a6b50d8201b41614ca46d))
+* documentation error ([f848fbc](https://github.com/Telicent-io/telicent-core-charts/commit/f848fbce9103a06fb7ef44e0213ad1705492b556))
+
 ## [1.1.2](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-data-v1.1.1...telicent-data-v1.1.2) (2026-12-04)
 
 
