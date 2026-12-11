@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.6](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-core-v2.2.5...telicent-core-v2.2.6) (2026-12-11)
+
+
+### Dependencies
+
+* bump admin-ui from 1.8.3 to 1.9.0 ([d12f131](https://github.com/Telicent-io/telicent-core-charts/commit/d12f131c35e66fc549fffd2561e76bf466c6cabb))
+
 ## [2.2.5](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-core-v2.2.4...telicent-core-v2.2.5) (2026-12-07)
 
 
