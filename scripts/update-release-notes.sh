@@ -31,9 +31,11 @@ add_table() {
   heading="$3"
   filter="$4"
 
-  echo "" >> "$TABLE"
-  echo "| $heading | Version | Release |" >> "$TABLE"
-  echo "|---|---|---|" >> "$TABLE"
+  {
+    echo ""
+    echo "| $heading | Version | Release |"
+    echo "|---|---|---|"
+  } >> "$TABLE"
 
   yq -r "$filter | [.name, .version] | @tsv" "$chart_file" |
   while IFS="$(printf '\t')" read -r name version; do
