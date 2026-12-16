@@ -685,6 +685,76 @@ entries:
   telicent-core:
   - apiVersion: v2
     appVersion: 2.0.0
+    created: "2026-12-16T14:45:25.694329131Z"
+    dependencies:
+    - condition: global.enterprise
+      name: admin-ui
+      repository: oci://quay.io/telicent/charts
+      version: 1.9.0
+    - name: auth
+      repository: oci://quay.io/telicent/charts
+      version: 0.4.15
+    - alias: catalog-api
+      condition: catalog-api.enabled
+      name: catalog-api
+      repository: oci://quay.io/telicent/charts
+      version: 0.4.3
+    - condition: catalog-ui.enabled
+      name: catalog-ui
+      repository: oci://quay.io/telicent/charts
+      version: 2.1.1
+    - condition: deletion-worker.enabled
+      name: deletion-worker
+      repository: oci://quay.io/telicent/charts
+      version: 1.1.8
+    - condition: global.enterprise
+      name: document-pipeline
+      repository: file://./charts/document-pipeline
+      version: ^0.2.3
+    - name: graph
+      repository: oci://quay.io/telicent/charts
+      version: 1.2.6
+    - condition: global.enterprise
+      name: graph-ui
+      repository: oci://quay.io/telicent/charts
+      version: 1.42.0
+    - condition: query-ui.enabled
+      name: query-ui
+      repository: oci://quay.io/telicent/charts
+      version: 1.8.0
+    - condition: global.enterprise
+      name: search
+      repository: oci://quay.io/telicent/charts
+      version: 2.2.20
+    - condition: global.enterprise
+      name: search-projector
+      repository: oci://quay.io/telicent/charts
+      version: 2.2.20
+    - condition: global.enterprise
+      name: search-ui
+      repository: oci://quay.io/telicent/charts
+      version: 4.25.1
+    - name: traefik-proxy
+      repository: oci://quay.io/telicent/charts
+      version: 0.2.1
+    - condition: global.enterprise
+      name: user-preferences
+      repository: oci://quay.io/telicent/charts
+      version: 2.0.13
+    description: 'Telicent CORE Platform, for all essential services and applications
+      for our secure data integration and knowledge graph platform. '
+    digest: b45772698969e6d19c18d5ac98460a8e4d4c5599f7a490bc92e7c9a017ce69c0
+    icon: https://avatars.githubusercontent.com/u/65304240?s=200&v=4
+    maintainers:
+    - name: telicent
+      url: https://github.com/Telicent-IO
+    name: telicent-core
+    type: application
+    urls:
+    - telicent-core-2.2.7.tgz
+    version: 2.2.7
+  - apiVersion: v2
+    appVersion: 2.0.0
     created: "2026-12-11T13:49:10.075927238Z"
     dependencies:
     - condition: global.enterprise
@@ -4752,4 +4822,4 @@ entries:
     urls:
     - telicent-preview-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-11T13:49:10.050889393Z"
+generated: "2026-12-16T14:45:25.6740745Z"
