@@ -38,7 +38,20 @@ jobs:
           target-branch: ${{ github.ref_name }}
           config-file: .github/release-please-config.json
           manifest-file: .github/release-please-manifest.json
+      - name: Install yq
+        run: |
+          sudo wget -qO /usr/local/bin/yq \
+            https://github.com/mikefarah/yq/releases/download/v4.44.3/yq_linux_amd64
+          sudo chmod +x /usr/local/bin/yq
 
+      - name: Append component release links
+        if: steps.release.outputs['charts/telicent-core--tag_name'] != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sh scripts/update-release-notes.sh \
+            "${{ steps.release.outputs['charts/telicent-core--tag_name'] }}"
+            
   publish:
     if: needs.create-release-pr-or-tag-release.outputs.releases_created == 'true'
     name: Publish Charts
