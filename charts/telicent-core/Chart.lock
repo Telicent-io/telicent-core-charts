@@ -5,9 +5,9 @@ dependencies:
 - name: auth
   repository: oci://quay.io/telicent/charts
   version: 0.4.15
-- name: catalogue-api
+- name: catalog-api
   repository: oci://quay.io/telicent/charts
-  version: 0.4.1
+  version: 0.4.3
 - name: catalog-ui
   repository: oci://quay.io/telicent/charts
   version: 2.1.1
@@ -41,5 +41,5 @@ dependencies:
 - name: user-preferences
   repository: oci://quay.io/telicent/charts
   version: 2.0.13
-digest: sha256:4098f097adead3b955086082f96ccbabd9e09dade5ccd704277aed6c79358e72
-generated: "2026-12-15T12:54:34.918466639Z"
+digest: sha256:1b5f16456824565b6496635b5c59329556a3696662203611fd52b3c457fddda5
+generated: "2026-12-16T13:25:42.66154Z"
