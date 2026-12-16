@@ -51,7 +51,7 @@ jobs:
         run: |
           sh scripts/update-release-notes.sh \
             "${{ steps.release.outputs['charts/telicent-core--tag_name'] }}"
-            
+
   publish:
     if: needs.create-release-pr-or-tag-release.outputs.releases_created == 'true'
     name: Publish Charts

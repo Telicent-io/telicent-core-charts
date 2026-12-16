@@ -20,7 +20,7 @@ charts:
       repository: Telicent-oss/smart-cache-graph
       tag_pattern: "{version}"
 
-    document-pipeline: 
+    document-pipeline:
       subcharts:
         smart-cache-documents:
           repository: Telicent-io/smart-cache-documents
