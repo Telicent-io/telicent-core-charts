@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.7](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-core-v2.2.6...telicent-core-v2.2.7) (2026-12-16)
+
+
+### Dependencies
+
+* bump catalog-ui from 2.1.0 to 2.1.1 ([fea5ff2](https://github.com/Telicent-io/telicent-core-charts/commit/fea5ff207a517cf2a3110154329aa07316aabc65))
+* catalog rename + bump to 0.4.3 ([1eaf5ac](https://github.com/Telicent-io/telicent-core-charts/commit/1eaf5aca44bfa18a6f8b8dc18a5df59376df55f1))
+
 ## [2.2.6](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-core-v2.2.5...telicent-core-v2.2.6) (2026-12-11)
 
 
