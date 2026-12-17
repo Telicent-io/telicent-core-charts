@@ -1,0 +1,67 @@
+charts:
+  telicent-core:
+    admin-ui:
+      repository: Telicent-io/telicent-apps
+      tag_pattern: "admin-v{version}"
+
+    auth:
+      repository: Telicent-io/auth-server
+      tag_pattern: "v{version}"
+
+    catalogue-api:
+      repository: Telicent-io/catalog-api
+      tag_pattern: "v{version}"
+
+    catalog-ui:
+      repository: Telicent-oss/catalogue
+      tag_pattern: "v{version}"
+
+    deletion-worker:
+      repository: Telicent-oss/smart-cache-graph
+      tag_pattern: "{version}"
+
+    document-pipeline:
+      subcharts:
+        smart-cache-documents:
+          repository: Telicent-io/smart-cache-documents
+          tag_pattern: "{version}"
+
+        rdf-document-tagger-dc:
+          repository: Telicent-io/rdf-document-tagger-dc
+          tag_pattern: "v{version}"
+
+        pipeline-entity-extraction:
+          repository: Telicent-io/pipeline-entity-extraction
+          tag_pattern: "v{version}"
+
+    graph:
+      repository: Telicent-oss/smart-cache-graph
+      tag_pattern: "{version}"
+
+    graph-ui:
+      repository: Telicent-io/telicent-apps
+      tag_pattern: "graph-v{version}"
+
+    query-ui:
+      repository: Telicent-oss/telicent-query
+      tag_pattern: "v{version}"
+
+    search:
+      repository: Telicent-io/smart-cache-search
+      tag_pattern: "{version}"
+
+    search-projector:
+      repository: Telicent-io/smart-cache-search
+      tag_pattern: "{version}"
+
+    search-ui:
+      repository: Telicent-io/telicent-apps
+      tag_pattern: "search-v{version}"
+
+    traefik-proxy:
+      repository: Telicent-io/telicent-traefik
+      tag_pattern: "v{version}"
+
+    user-preferences:
+      repository: Telicent-io/user-preferences-service
+      tag_pattern: "{version}"
