@@ -39,12 +39,14 @@ jobs:
           config-file: .github/release-please-config.json
           manifest-file: .github/release-please-manifest.json
       - name: Install yq
+        continue-on-error: true
         run: |
           sudo wget -qO /usr/local/bin/yq \
             https://github.com/mikefarah/yq/releases/download/v4.44.3/yq_linux_amd64
           sudo chmod +x /usr/local/bin/yq
 
       - name: Append component release links
+        continue-on-error: true
         if: steps.release.outputs['charts/telicent-core--tag_name'] != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
