@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.8](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-core-v2.2.7...telicent-core-v2.2.8) (2026-12-17)
+
+
+### Dependencies
+
+* bump traefik-proxy from 0.2.1 to 0.2.2 ([d85b433](https://github.com/Telicent-io/telicent-core-charts/commit/d85b4335379f310a9f17963cbd5a9c9338289c34))
+
 ## [2.2.7](https://github.com/Telicent-io/telicent-core-charts/compare/telicent-core-v2.2.6...telicent-core-v2.2.7) (2026-12-16)
 
 
