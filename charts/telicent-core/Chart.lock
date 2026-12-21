@@ -22,7 +22,7 @@ dependencies:
   version: 1.2.6
 - name: graph-ui
   repository: oci://quay.io/telicent/charts
-  version: 1.42.0
+  version: 1.43.0
 - name: query-ui
   repository: oci://quay.io/telicent/charts
   version: 1.8.0
@@ -41,5 +41,5 @@ dependencies:
 - name: user-preferences
   repository: oci://quay.io/telicent/charts
   version: 2.0.13
-digest: sha256:e22a1cd577b79360f70198744d7c5d7fb156b0d62456b9b3331fa1717ed2967d
-generated: "2026-12-17T11:05:59.578039877Z"
+digest: sha256:c1c5d7c078c801f3862564bc789a958a42eb3f8074c71fb7a971ac04a2d377d6
+generated: "2026-12-21T12:59:55.836183527Z"
